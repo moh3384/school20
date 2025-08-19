@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ْ</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="header">
+    <div class="title">التحضير الأسبوعي لمدارس ابن رشد</div>
+    <div class="teacher-fixed" id="teacherFixed"></div>
+  </div>
+  <div class="teacher-display">
+  <span id="selectedTeacherName"></span>
+</div>
+
+<br>
+  <div class="wrap">
+    <div class="toolbar">
+      <label>اسم المعلم:</label>
+      <select id="teacherName" onchange="saveTeacherName()">
+        <option value="">اختر اسم المعلم</option>
+      </select>
+      <button onclick="window.print()">طباعة</button>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>اليوم</th>
+          <th>1</th>
+          <th>2</th>
+          <th>3</th>
+          <th>4</th>
+          <th>5</th>
+          <th>6</th>
+          <th>7</th>
+          <th>8</th>
+        </tr>
+      </thead>
+
+    
+      <tbody id="tbody">
+        <!-- يتم ملء الصفوف بالجافاسكربت -->
+      </tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+  <h3>مطور الموقع : أ. مهند صلوي </h3>
+</body>
+</html>

@@ -1,0 +1,122 @@
+:root {
+  --maxw: 1000px;
+  --border: #333;
+  --soft: #f7f7f7;
+}
+
+body {
+  font-family: "Tahoma", "Cairo", system-ui, sans-serif;
+  background: #fafafa;
+  margin: 0;
+  padding: 24px;
+}
+
+.wrap {
+  max-width: var(--maxw);
+  margin: 0 auto;
+}
+
+.toolbar {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  margin: 0 auto 12px;
+  max-width: var(--maxw);
+  align-items: center;
+}
+
+button {
+  border: 1px solid #999;
+  background: white;
+  padding: 10px 14px;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+button:hover {
+  background: #f0f0f0;
+}
+
+.header {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 10px 0;
+}
+
+.teacher-fixed {
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 5px;
+  color: #222;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border: 1px solid var(--border);
+  table-layout: fixed;
+}
+
+thead th {
+  background: rgb(101, 103, 101);
+  color: white;
+  border: 1px solid var(--border);
+  padding: 10px;
+  font-weight: 700;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+tbody td {
+  border: 1px solid var(--border);
+  padding: 8px;
+  min-height: 44px;
+  vertical-align: top;
+  text-align: center;
+}
+
+select, input {
+  padding: 6px;
+  font-family: inherit;
+}
+
+@media print {
+  body {
+    background: white;
+    padding: 0;
+  }
+
+  .toolbar {
+    display: none;
+  }
+
+  .wrap {
+    max-width: unset;
+    margin: 0;
+  }
+
+  .header {
+    border: none;
+  }
+
+  thead th {
+    position: static;
+  }
+
+  select,
+  input {
+    border: none;
+  }
+}
